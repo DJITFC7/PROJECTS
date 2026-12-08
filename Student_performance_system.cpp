@@ -6,7 +6,7 @@ int main(){
 	string name;
 	cout<<"Please enter your name"<<endl;
 	cin>>name;
-	int matric_number;
+	long matric_number;
 	cout<<"Please enter your matric number"<<endl;
 	cin>>matric_number;
 	short age;

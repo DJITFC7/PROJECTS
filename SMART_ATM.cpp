@@ -63,7 +63,7 @@ int main(){
 		exit(1);
 	}
 	if (NB <= 5000){
-		cout<< "Withdrawal can't be made not enough finds remaining in account"<<endl;
+		cout<< "Withdrawal can't be made not enough funds remaining in account"<<endl;
 		exit(1);
 	}
     
